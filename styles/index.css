@@ -1,0 +1,172 @@
+:root {
+    /* Fondos */
+    --bg-principal: #12141d;
+    --bg-tarjeta: #1b1f2e;
+    --bg-tarjeta-hover: #23283b;
+
+    /* Colores de Marca y Acentos Mágicos */
+    --dorado-clover: #bd954c;
+    --dorado-hover: #f2c963;
+    --rojo-antimagia: #e63946;
+    --rojo-hover: #f24b58;
+    --verde-viento: #2ec4b6;
+    --verde-hover: #3cd9ca;
+
+    /* Tipografía */
+    --texto-principal: #f4f5f7;
+    --texto-secundario: #9ba3b5;
+    --texto-oscuro: #12141d;
+
+    /* Bordes y Sombras */
+    --borde-sutil: rgba(229, 184, 75, 0.25);
+    --sombra-tarjeta: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+html {
+    font-size: 62.5%;
+    box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.6rem;
+    line-height: 1.6;
+    background-color: var(--bg-principal);
+    color: var(--texto-principal);
+    margin: 0;
+    padding: 0 2rem 6rem 2rem;
+}
+
+/*Header y navegación*/
+.header {
+    padding: 4rem 0 2rem 0;
+    text-align: center;
+}
+
+h1 {
+    font-family: "Cinzel", serif;
+    font-size: clamp(3.6rem, 6vw, 7rem);
+    color: var(--dorado-clover);
+    margin: 0 0 2 rem 0;
+    letter-spacing: 2px;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+h2 {
+    font-family: "Cinzel", serif;
+    color: var(--dorado-clover);
+    font-size: 2.4rem;
+    margin-top: 0;
+}
+
+.navegacion ul {
+    list-style: none;
+    padding: 1.5rem 3rem;
+    margin: 0 auto;
+    max-width: 80rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    background-color: var(--bg-tarjeta);
+    border: 1px solid var(--borde-sutil);
+    border-radius: 5rem;
+    box-shadow: var(--sombra-tarjeta);
+}
+
+.navegacion a {
+    font-size: 1.6rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--texto-principal);
+    transition: color 0.3s ease;
+}
+
+.navegacion a:hover {
+    color: var(--dorado-clover);
+}
+
+/*COntenedor principal*/
+.contenedor {
+    max-width: 110rem;
+    margin: 4rem auto 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+/*Estilo para tarjetas*/
+.tarjeta {
+    background-color: var(--bg-tarjeta);
+    border: 1px solid var(--borde-sutil);
+    border-radius: 1.2rem;
+    padding: 3rem;
+    box-shadow: var(--sombra-tarjeta);
+}
+
+/*Introducción*/
+.introduccion {
+    display: flex;
+    align-items: center;
+    gap: 3.6rem;
+}
+
+.introduccion img {
+    width: 100%;
+    max-width: 40rem;
+    border-radius: 0.8rem;
+    border: 2px solid var(--dorado-clover);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.introduccion span {
+    color: var(--dorado-hover);
+    font-weight: 600;
+}
+
+p {
+    color: var(--texto-secundario);
+    margin: 0;
+}
+
+/*Frase*/
+.frase {
+    background-color: var(--bg-tarjeta);
+    border-left: 5px solid var(--rojo-antimagia);
+    border-radius: 0.8rem;
+    padding: 2.5rem 3rem;
+    margin: 0;
+    box-shadow: var(--sombra-tarjeta);
+}
+
+.frase p {
+    font-family: "Cinzel", serif;
+    font-size: 2.2rem;
+    color: var(--texto-principal);
+    font-style: italic;
+    margin-bottom: 0.5rem;
+}
+
+.frase cite {
+    color: var(--dorado-clover);
+    font-weight: 600;
+    font-style: normal;
+}
+
+@media (max-width: 760px) {
+    .introduccion {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navegacion ul {
+        border-radius: 1.5rem;
+        gap: 1.5rem;
+    }
+}

@@ -1,0 +1,151 @@
+[
+    {
+        "id": 1,
+        "nombre": "Asta",
+        "escuadron": "Toros Negros",
+        "magia": "Antimagia",
+        "grimorio": "Trebol de 5 hojas",
+        "img": "img/asta.webp",
+        "descripcion": "Asta 「アスタ, Asuta] un huérfano que quedó bajo el cuidado de una iglesia en el pueblo de Hage. Él es el portador de un Grimorio del Trébol de Cinco Hojas y miembro de la orden del Toro Negro y los Caballeros Reales del Reino del Trébol. Él es un Caballero Mágico superior de primera clase. Es anfitrión del demonio Liebe."
+    },
+
+    {
+        "id": 2,
+        "nombre": "Yami sukehiro",
+        "escuadron": "Toros Negros",
+        "magia": "Magia de obscuridad",
+        "grimorio": "Trebol de 3 hojas",
+        "img": "img/yami.webp",
+        "descripcion": "Yami Sukehiro 「ヤミ・スケヒロ, Yami Sukehiro」es el capitán de uno de los escuadrones de los Caballeros Mágicos del Reino del Trébol, los Toros Negros."
+    },
+
+    {
+        "id": 3,
+        "nombre": "Natch",
+        "escuadron": "Toros Negros",
+        "magia": "Magia de sombras",
+        "grimorio": "Trebol de 3 hojas",
+        "img": "img/nacht.webp",
+        "descripcion": "Nacht Faust 「ナハト ファウスト, Nahato Faust」 es un antiguo noble de la arruinada Casa Faust es el vicecapitán de los Toros Negros, el escuadrón de Caballeros Mágicos del Reino del Trébol.[1]. Controla el poder de un demonio llamado Gimodelo.[2] y 3 demonios más"
+    },
+
+    {
+        "id": 4,
+        "nombre": "Noelle Silva",
+        "escuadron": "Toros Negros",
+        "magia": "Magia de agua",
+        "grimorio": "Trebol de 3 hojas",
+        "img": "img/noelle.webp",
+        "descripcion": "Noelle Silva 「ノエル・シルヴァ, Noeru Shiruva」 es un miembro de la nobleza y la hermana menor del capitán de Águila Plateada. Es una de las protagonistas principales de la serie. Se unió a los Toros Negros a la vez que Asta."
+    },
+
+    {
+        "id": 5,
+        "nombre": "Finral Roulacase",
+        "escuadron": "Toros Negros",
+        "magia": "Magia espacial",
+        "grimorio": "Trebol de 3 hojas",
+        "img": "img/finral.webp",
+        "descripcion": "Finral Roulacase 「ワインラル・ルーラケイス, Wainraru Rūrakeisu」 es un caballero mágico, siendo miembro de Toro Negro. Es un mago usuario de un rara magia espacial. Procede de Tota."
+    },
+
+    {
+        "id": 6,
+        "nombre": "Gordon Agrippa",
+        "escuadron": "Toros Negros",
+        "magia": "Magia de veneno",
+        "grimorio": "Trebol de 3 hojas",
+        "img": "img/gordon.webp",
+        "descripcion": "Gordon Agrippa (ゴードン・アグリッパ, Gōdon Agurippa) es un miembro del escuadrón de los Caballeros Mágicos, Toro Negro del Reino del Trébol."
+    },
+
+    {
+        "id": 7,
+        "nombre": "Magna Swing",
+        "escuadron": "Toros Negros",
+        "magia": "Magia de fuego",
+        "grimorio": "Trebol de 3 hojas",
+        "img": "img/magna.webp",
+        "descripcion": "Magna Swing 「マグナ・スウイング, Maguna Sūingu」 es un miembro de Toro Negro. Magna procede del pueblo Rayaka donde creció y consiguió su Grimorio."
+    },
+
+    {
+        "id": 8,
+        "nombre": "Luck Voltia",
+        "escuadron": "Toros Negros",
+        "magia": "Magia de rayo",
+        "grimorio": "Trebol de 3 hojas",
+        "img": "img/luck.webp",
+        "descripcion": "Luck Voltia 「ラツク·ボルチイア, Ratsuku Boruchiia」 es un Toro Negro, Caballero Real y Caballero Mágico Junior Clase 5 del Reino del Trébol.[1][2] También es el recipiente humano del elfo lufulu.[3]"
+    },
+
+    {
+        "id": 9,
+        "nombre": "Charmy Pappitson",
+        "escuadron": "Toros Negros",
+        "magia": "Magia de algodon / Magia de comida",
+        "grimorio": "Trebol de 3 hojas",
+        "img": "img/charmy.webp",
+        "descripcion": "Charmy Pappitson 「チャーミー・パピットソン, Chāmī Papittoson」 es una birracial ciudadana del Reino del Trébol y forma parte del escuadrón de Caballeros Mágicos, Toro Negro. Al ser una birracial híbrida Charmy posee sangre de enano y humano por lo que tiene la habilidad de usar dos tipos de magia diferentes."
+    },
+
+    {
+        "id": 10,
+        "nombre": "Gauche Adlai",
+        "escuadron": "Toros Negros",
+        "magia": "Magia de espejo",
+        "grimorio": "Trebol de 3 hojas",
+        "img": "img/gauche.webp",
+        "descripcion": "Gauche Adlai 「ゴーシユ・アドレイ, Gōshiyu Adorei」 es un caballero mágico y miembro de los Toro Negro. "
+    },
+
+    {
+        "id": 11,
+        "nombre": "Vanessa Enoteca",
+        "escuadron": "Toros Negros",
+        "magia": "Magia de hilos",
+        "grimorio": "Trebol de 3 hojas",
+        "img": "img/vanessa.webp",
+        "descripcion": "Vanessa Enoteca 「バネッサ・エノテーカ, Banessa Enotēka」 es una bruja, proveniente del Bosque de las Brujas. Es miembro del escuadrón Toro Negro."
+    },
+
+    {
+        "id": 12,
+        "nombre": "Grey",
+        "escuadron": "Toros Negros",
+        "magia": "Magia de transmutacion",
+        "grimorio": "Trebol de 3 hojas",
+        "img": "img/grey.webp",
+        "descripcion": "Grey 「グレイ, Gurei」 , cuyo verdadero nombre se desconoce pero se sabe que pertenece a la familia whitree, es un Caballero Mágico de 3ra clase del escuadrón Toro Negro del Reino del Trébol."
+    },
+
+    {
+        "id": 13,
+        "nombre": "Zora Ideale",
+        "escuadron": "Toros Negros",
+        "magia": "Magia de trampas",
+        "grimorio": "Trebol de 3 hojas",
+        "img": "img/zora.webp",
+        "descripcion": "Zora Ideale 「ゾラ・イデアーレ, Zora Ideāre」 es el hijo de Zara Ideale, el primer caballero mágico plebeyo, y es miembro de la escuadra de los Caballeros Mágicos, Toro Negro del Reino del Trébol. Asume la identidad de Xerx Lugner durante el Examen de Selección de los Caballeros Reales."
+    },
+
+    {
+        "id": 14,
+        "nombre": "Henry Legolant",
+        "escuadron": "Toros Negros",
+        "magia": "Magia de recombinación",
+        "grimorio": "Trebol de 3 hojas",
+        "img": "img/henry.webp",
+        "descripcion": "Henry Legolant 「ヘンリー・レゴラント, Henrī Regoranto」 es un miembro del escuadrón de Caballeros Mágicos, Toro Negro del Reino del Trébol."
+    },
+
+    {
+        "id": 15,
+        "nombre": "Secre Swallowtail",
+        "escuadron": "Toros Negros",
+        "magia": "Magia de sellado",
+        "grimorio": "Trebol de 3 hojas",
+        "img": "img/secre.webp",
+        "descripcion": "Secre Swallowtail 「セクレ, Sekure Suwaroteiru」 o mejor conocida como Nero 「ネロ, Nero」 es una noble que fue transformada en un Anti-pájaro que sigue a Asta, después de conocerlo en el examen de admisión a Caballero Mágico."
+    }
+]
